@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-37fbd6563d9f47bd98c3b230ab498293-deployment-298db2b2-066e-440a-935a-8b6d38967577
+  namespace: apps-release
+data:
+    RATE_LIMITER_CAPACITY: "2000"
+    RATE_LIMITER_REFILL_RATE: "600"
+    RATE_LIMITER_EXEMPTED_PATH: ""
